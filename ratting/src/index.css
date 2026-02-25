@@ -1,0 +1,51 @@
+.container{
+  width: 100%;
+  height: 100vh;
+  margin:0;
+  padding: 30px;
+  background-color: rgb(165, 161, 161);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.box{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 500px;
+  background-color: white;
+  padding: 40px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  border-radius: 15px;
+}
+.title{
+  color: rgb(105, 103, 103);
+  font-size: 3rem;
+}
+.count{
+  color: rgb(80, 79, 79);
+  font-size: 5rem;
+}
+.btn-group{
+  width: 500px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+input{
+  padding: 10px;
+  width: 300px;
+}
+button{
+  padding: 10px 30px;
+  border: none;
+  border-radius: 5px;
+  background-color: rgb(40, 147, 209);
+  color: white;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+button:hover{
+  transform: scale(1.07);
+}
